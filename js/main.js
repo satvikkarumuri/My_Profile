@@ -133,7 +133,12 @@
   }
 
   function renderProjectCard(project) {
-    const isLogo = project.cardFit === "contain";
+    const thumbClass =
+      project.cardFit === "contain"
+        ? "is-logo"
+        : project.cardFit === "cad"
+        ? "is-cad"
+        : "";
     const thumbHtml = project.cardThumbnail
       ? `<img src="${escapeHtml(project.cardThumbnail)}" alt="${escapeHtml(project.title)}" loading="lazy" />`
       : `<div class="project-thumb-placeholder">
@@ -153,7 +158,7 @@
 
     return `
       <a href="project.html?id=${encodeURIComponent(project.slug)}" class="project-card">
-        <div class="project-thumb ${isLogo ? "is-logo" : ""}">
+        <div class="project-thumb ${thumbClass}">
           ${thumbHtml}
           <div class="project-badge-overlay">
             <span class="project-badge">${escapeHtml(project.category)}</span>
@@ -162,7 +167,6 @@
         <div class="project-body">
           <div class="project-meta">
             <span>${escapeHtml(project.period)}</span>
-            <span>${escapeHtml(project.location)}</span>
           </div>
           <h3 class="project-title">${escapeHtml(project.title)}</h3>
           <p class="project-summary">${escapeHtml(project.summary)}</p>
@@ -351,7 +355,6 @@
           <span class="tag tag-accent">${escapeHtml(project.category)}</span>
           <span class="tag tag-success">${escapeHtml(project.status)}</span>
           <span class="tag">${escapeHtml(project.period)}</span>
-          <span class="tag">${escapeHtml(project.location)}</span>
         </div>
         <h1 class="section-title" style="font-size: clamp(1.75rem, 3.2vw, 2.5rem);">${escapeHtml(project.title)}</h1>
         <p class="section-subtitle" style="max-width: 780px; margin-top: 0.65rem;">${escapeHtml(project.summary)}</p>
@@ -437,10 +440,6 @@
           <div class="spec-cell" style="margin-bottom: 0.6rem;">
             <span class="spec-label">Timeline</span>
             <span class="spec-value">${escapeHtml(project.period)}</span>
-          </div>
-          <div class="spec-cell" style="margin-bottom: 0.6rem;">
-            <span class="spec-label">Context / Location</span>
-            <span class="spec-value">${escapeHtml(project.location)}</span>
           </div>
           <div class="spec-cell" style="margin-bottom: 1rem;">
             <span class="spec-label">Status</span>

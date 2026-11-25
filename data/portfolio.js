@@ -176,8 +176,7 @@ window.PORTFOLIO_DATA = {
           images: [
             { src: "assets/projects/eco26-gdt-bracket.jpg", caption: "ASME Y14.5 GD&T drawing (3-datum reference frame) for Firewall Truss Attachment V2" },
             { src: "assets/projects/eco26-gdt-connector.jpg", caption: "ASME Y14.5 GD&T drawing for lathe-turned & tapped 6061 Carbon Tube Connector" },
-            { src: "assets/projects/eco26-bom.png", caption: "Supermileage Rear Truss Bill of Materials ($338.66 total)" },
-            { src: "assets/projects/eco26-gasoline-alley.jpg", caption: "Eco Illini Supermileage team at Gasoline Alley competition" }
+            { src: "assets/projects/eco26-bom.png", caption: "Supermileage Rear Truss Bill of Materials ($338.66 total)" }
           ]
         }
       ]
@@ -327,7 +326,6 @@ window.PORTFOLIO_DATA = {
       timelineColor: "indigo",
       period: "Jan 2026 – May 2026",
       timelineDate: "Jan – May 2026",
-      location: "Urbana, IL · SE 101",
       status: "Completed",
       cardThumbnail: "assets/projects/cover-rc-bulldozer.png",
       cardFit: "cover",
@@ -349,7 +347,7 @@ window.PORTFOLIO_DATA = {
         {
           heading: "Teardown & Subassembly Engineering",
           paragraphs: [
-            "As part of SE 101: Engineering Graphics and Design at UIUC, I led the mechanical reverse engineering and full CAD reconstruction of a 1:20 scale remote-controlled bulldozer, documenting over 70 unique components."
+            "Led the mechanical reverse engineering and full CAD reconstruction of a 1:20 scale remote-controlled bulldozer, documenting over 70 unique components."
           ],
           bullets: [
             "Multi-Stage Reduction Gearbox: Modeled a worm gear, 36-tooth gears, and multiple 10–36 tooth gear stacks translating high-speed DC motor output into high-torque track drive.",
@@ -384,8 +382,8 @@ window.PORTFOLIO_DATA = {
       timelineDate: "Aug 2025 – May 2026",
       location: "Urbana, IL · Year 1",
       status: "Completed",
-      cardThumbnail: "assets/projects/eco-logo.png",
-      cardFit: "contain",
+      cardThumbnail: "assets/projects/eco-steering-cad.png",
+      cardFit: "cad",
       summary: "2025–2026 vehicle steering rack, knuckle, and brake caliper mount CAD, 3 ASME Y14.5 GD&T drawings, 16% weight reduction, and 490 N FEA validation (2.5+ MOS).",
       metrics: [
         { label: "Weight Reduction", value: "~16% Lighter" },
@@ -414,7 +412,8 @@ window.PORTFOLIO_DATA = {
             "Machinability & Competition Troubleshooting: Drafted 3 machine-ready drawings with ASME Y14.5 GD&T (reducing mill & lathe setups by 20%) and led on-site mechanical troubleshooting during competition."
           ],
           images: [
-            { src: "assets/projects/eco-fea.png", caption: "Finite Element Analysis (FEA) stress & deformation validation under 490 N load" }
+            { src: "assets/projects/eco-fea.png", caption: "Finite Element Analysis (FEA) stress & deformation validation under 490 N load" },
+            { src: "assets/projects/eco26-gasoline-alley.jpg", caption: "Eco Illini Supermileage team at Gasoline Alley competition" }
           ]
         }
       ]
@@ -515,8 +514,8 @@ window.PORTFOLIO_DATA = {
       timelineDate: "Sep – Dec 2025",
       location: "Sunnyvale, CA · Internship",
       status: "Completed",
-      cardThumbnail: "assets/projects/lensai-logo.jpg",
-      cardFit: "contain",
+      cardThumbnail: "assets/projects/lensai-cad.png",
+      cardFit: "cover",
       summary: "Compact wearable CAD packaging dual PCBs, batteries, and bone conduction transducers within ±0.1 mm snap-fit tolerances across 12+ FDM iterations.",
       metrics: [
         { label: "Mass Reduction", value: "14% Lighter" },

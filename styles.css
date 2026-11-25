@@ -632,6 +632,15 @@ button {
   padding: 1.15rem;
 }
 
+.project-thumb.is-cad {
+  background: #b0b0b0;
+}
+
+.project-thumb.is-cad img {
+  object-fit: contain;
+  padding: 0.25rem;
+}
+
 .project-card:hover .project-thumb img {
   transform: scale(1.03);
 }
