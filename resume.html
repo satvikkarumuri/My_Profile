@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Satvik Karumuri</title>
+  <meta name="description" content="Resume of Satvik Karumuri — Engineering Mechanics at UIUC." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="resume">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Engineering Portfolio Home">
+        <span class="brand-mark">SK</span>
+        <span>Engineering Portfolio</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html" class="active">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/Satvik_Karumuri_Resume.pdf" class="btn btn-primary btn-sm" download>Resume PDF</a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top: 3rem;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Curriculum Vitae</div>
+            <h1 class="section-title">Resume</h1>
+            <p class="section-subtitle">Preview or download a PDF copy of my engineering resume.</p>
+          </div>
+        </div>
+        <div class="resume-panel">
+          <div class="resume-toolbar">
+            <div>
+              <strong>Satvik_Karumuri_Resume.pdf</strong>
+              <span class="brand-sub" style="margin-left: 0.5rem;">University of Illinois Urbana-Champaign · B.S. Engineering Mechanics</span>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+              <a href="assets/Satvik_Karumuri_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Open in New Tab ↗</a>
+              <a href="assets/Satvik_Karumuri_Resume.pdf" download class="btn btn-primary btn-sm">Download PDF ↓</a>
+            </div>
+          </div>
+          <div class="resume-frame-wrap">
+            <iframe src="assets/Satvik_Karumuri_Resume.pdf#view=FitH" title="Satvik Karumuri Resume PDF"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="footer-year"></span> Satvik Karumuri · Engineering Portfolio</span>
+      <span><a href="contact.html" style="color: var(--accent);">Contact &amp; Opportunities →</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/portfolio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

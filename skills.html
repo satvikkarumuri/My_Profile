@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills &amp; Experience — Satvik Karumuri</title>
+  <meta name="description" content="Technical skills, manufacturing experience, UIUC coursework, and engineering roles for Satvik Karumuri." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="skills">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Engineering Portfolio Home">
+        <span class="brand-mark">SK</span>
+        <span>Engineering Portfolio</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html" class="active">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/Satvik_Karumuri_Resume.pdf" class="btn btn-primary btn-sm" download>Resume PDF</a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top: 3rem; padding-bottom: 2.5rem;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Technical Toolkit</div>
+            <h1 class="section-title">Skills, Manufacturing &amp; Coursework</h1>
+            <p class="section-subtitle">University of Illinois at Urbana-Champaign · B.S. in Engineering Mechanics (Dec 2028) · 3.84 GPA · Dean's List</p>
+          </div>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 1.5rem;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Background</div>
+            <h2 class="section-title">Experience &amp; Leadership</h2>
+          </div>
+        </div>
+        <div class="experience-list" id="experience-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="footer-year"></span> Satvik Karumuri · Engineering Portfolio</span>
+      <span><a href="resume.html" style="color: var(--accent);">View Resume →</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/portfolio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

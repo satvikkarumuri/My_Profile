@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satvik Karumuri — Engineering Portfolio</title>
+  <meta name="description" content="Personal engineering portfolio of Satvik Karumuri — Mechanical Design, CAD/FEA, Robotics, and Embedded Systems." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Engineering Portfolio Home">
+        <span class="brand-mark">SK</span>
+        <span>Engineering Portfolio</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/Satvik_Karumuri_Resume.pdf" class="btn btn-primary btn-sm" download>Resume PDF</a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-availability">Seeking 2027 Engineering Internships</span>
+            </div>
+            <h1 class="hero-title" id="hero-name">Satvik Karumuri</h1>
+            <p class="hero-bio" id="hero-bio"></p>
+            <div class="hero-actions">
+              <a href="projects.html" class="btn btn-primary">View All Projects</a>
+              <a href="resume.html" class="btn btn-secondary">Resume</a>
+              <a id="hero-linkedin" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn</a>
+              <a id="hero-github" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+            </div>
+          </div>
+
+          <aside class="profile-card" aria-label="Engineer profile snapshot">
+            <div class="profile-photo-wrap">
+              <img id="hero-photo" src="assets/images/headshot.jpg" alt="Portrait of Satvik Karumuri" />
+            </div>
+            <div class="profile-specs">
+              <div class="spec-cell">
+                <span class="spec-label">College</span>
+                <span class="spec-value" id="spec-college">UIUC</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Major</span>
+                <span class="spec-value" id="spec-major">B.S. Engineering Mechanics</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Graduation</span>
+                <span class="spec-value" id="spec-grad">Dec 2028</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Academic Standing</span>
+                <span class="spec-value" id="spec-gpa">3.84 GPA · Dean's List</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Location</span>
+                <span class="spec-value" id="spec-location">Naperville, IL</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Focus</span>
+                <span class="spec-value" id="spec-focus">Structures, CAD &amp; Robotics</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 2rem; padding-bottom: 2.5rem;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Featured Highlights</div>
+            <h2 class="section-title">Eco Illini Supermileage &amp; LensAI Internship</h2>
+            <p class="section-subtitle">Quick snapshots of my recent mechanical engineering work — click more to read the full technical breakdown.</p>
+          </div>
+          <a href="projects.html" class="btn btn-secondary btn-sm">All Projects →</a>
+        </div>
+        <div class="highlights-grid" id="home-highlights"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 1.5rem;">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 1.4rem;">
+          <div>
+            <h2 class="section-title">Images of Me Throughout Engineering</h2>
+          </div>
+        </div>
+        <div class="photos-grid" id="home-photos"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="footer-year"></span> Satvik Karumuri · Engineering Portfolio</span>
+      <span><a href="contact.html" style="color: var(--accent);">Contact &amp; Opportunities →</a></span>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close image preview">×</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/portfolio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
