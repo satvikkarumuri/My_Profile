@@ -117,7 +117,7 @@
         .map(
           (item) => `
           <article class="highlight-card">
-            <div class="highlight-thumb">
+            <div class="highlight-thumb ${item.imageFit === "cover" ? "is-cover" : ""}">
               <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" />
             </div>
             <div>

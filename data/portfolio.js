@@ -327,7 +327,7 @@ window.PORTFOLIO_DATA = {
       period: "Jan 2026 – May 2026",
       timelineDate: "Jan – May 2026",
       status: "Completed",
-      cardThumbnail: "assets/projects/cover-rc-bulldozer.png",
+      cardThumbnail: "assets/projects/rc-bulldozer-hero-render.jpg",
       cardFit: "cover",
       summary: "Full teardown, 70+ part parametric CAD reconstruction, multi-stage reduction gearbox modeling, tolerance stack-up analysis, and structural FEA validation.",
       metrics: [
@@ -355,6 +355,7 @@ window.PORTFOLIO_DATA = {
             "Subsystem Packaging: Packaged electronics and cabin subsystems inside the chassis, mapping clear envelopes to eliminate linkage interference."
           ],
           images: [
+            { src: "assets/projects/cover-rc-bulldozer.png", caption: "1:20 scale RC Bulldozer full CAD render" },
             { src: "assets/projects/rc-bulldozer-cad.png", caption: "Complete 1:20 scale RC Bulldozer assembly reconstruction" },
             { src: "assets/projects/rc-bulldozer-drivetrain.png", caption: "Dual-motor multi-stage gearbox & drivetrain packaging" }
           ]
