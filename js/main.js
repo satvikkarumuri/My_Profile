@@ -98,7 +98,7 @@
   }
 
   function initHomePage() {
-    const { profile, homeHighlights, engineeringPhotos } = data;
+    const { profile, homeHighlights } = data;
     setText("hero-availability", profile.availability);
     setText("hero-name", profile.name);
     setText("hero-bio", profile.aboutMe);
@@ -129,19 +129,6 @@
           </article>`
         )
         .join("");
-    }
-
-    const photosEl = document.getElementById("home-photos");
-    if (photosEl && engineeringPhotos?.length) {
-      photosEl.innerHTML = engineeringPhotos
-        .map(
-          (item, idx) => `
-          <button type="button" class="photo-tile" data-idx="${idx}">
-            <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.alt || "Engineering photo")}" loading="lazy" />
-          </button>`
-        )
-        .join("");
-      bindLightbox(photosEl, engineeringPhotos, ".photo-tile");
     }
   }
 

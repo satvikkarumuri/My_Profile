@@ -43,25 +43,6 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  engineeringPhotos: [
-    {
-      src: "assets/images/nasa-engine-photo.jpg",
-      alt: "Satvik beside a rocket propulsion engine display"
-    },
-    {
-      src: "assets/projects/vex-senior-team.jpg",
-      alt: "Senior year VEX Robotics World-qualifying team"
-    },
-    {
-      src: "assets/projects/vex-state-team.jpg",
-      alt: "VEX Robotics State Championship team"
-    },
-    {
-      src: "assets/images/little-me-robotics.jpg",
-      alt: "Early robotics competition build"
-    }
-  ],
-
   experiences: [
     {
       role: "Chassis & Structural Subsystems Lead",
